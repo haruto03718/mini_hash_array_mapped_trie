@@ -1,0 +1,14 @@
+[project]
+name = "mini-hash-array-mapped-trie"
+version = "0.1.0"
+description = "Hash-chunk trie map storing past versions with shared subtrees."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
