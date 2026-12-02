@@ -45,3 +45,10 @@ re-hash keys to hide this; it reports the behaviour honestly instead.
 Deletion is also not the exact inverse of insertion for the tree's shape. When a
 branch drops to a single leaf it is collapsed, so two maps that are `==` may
 have different internal shapes. Equality compares contents, not structure.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
